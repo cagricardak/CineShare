@@ -1,0 +1,29 @@
+﻿@model List<CineShare.Models.Film>
+
+@{
+    ViewData["Title"] = "Film Listesi";
+}
+
+<h2>Paylaşılan Film Önerileri</h2>
+
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Ad</th>
+            <th>Tür</th>
+            <th>Açıklama</th>
+            <th>Öneren</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var film in Model)
+        {
+            <tr>
+                <td>@film.Ad</td>
+                <td>@film.Tur</td>
+                <td>@film.Aciklama</td>
+                <td>@film.Kullanici</td>
+            </tr>
+        }
+    </tbody>
+</table>
